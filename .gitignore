@@ -3,3 +3,8 @@ __pycache__/
 data/
 runs/
 __marimo__/
+
+# fora do repositório público
+docs/
+experiments/logs/
+experiments/resultados/
